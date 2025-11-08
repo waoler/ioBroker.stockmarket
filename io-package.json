@@ -61,6 +61,7 @@
 		"extIcon": "https://raw.githubusercontent.com/waoler/ioBroker.stockmarket/master/admin/stockmarket.png",
 		"readme": "https://github.com/waoler/ioBroker.stockmarket/blob/master/README.md",
 		"loglevel": "info",
+		"tier": 2,
 		"mode": "schedule",
         "schedule": "*/15 * * * *",
 		"type": "misc-data",
