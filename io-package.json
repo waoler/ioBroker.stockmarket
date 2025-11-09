@@ -53,7 +53,10 @@
 			"stockmarket",
 			"iobroker"
 		],
-		"license": "MIT",
+		"licenseInformation": {
+			"type": "free",
+			"license": "MIT"
+		},
 		"platform": "Javascript/Node.js",
 		"main": "main.js",
 		"icon": "stockmarket.png",
