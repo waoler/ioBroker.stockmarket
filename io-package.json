@@ -55,7 +55,6 @@
 		],
 		"license": "MIT",
 		"platform": "Javascript/Node.js",
-		"main": "main.js",
 		"icon": "stockmarket.png",
 		"enabled": true,
 		"extIcon": "https://raw.githubusercontent.com/waoler/ioBroker.stockmarket/master/admin/stockmarket.png",
