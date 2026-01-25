@@ -9,9 +9,9 @@
   "homepage": "https://github.com/waoler/ioBroker.stockmarket",
   "license": "MIT",
   "keywords": [
+    "ioBroker",
     "stock",
-    "stockmarket",
-    "iobroker"
+    "stockmarket"
   ],
   "repository": {
     "type": "git",
