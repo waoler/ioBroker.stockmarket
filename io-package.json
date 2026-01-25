@@ -50,8 +50,7 @@
 		],
 		"keywords": [
 			"stock",
-			"stockmarket",
-			"iobroker"
+			"stockmarket"
 		],
 		"license": "MIT",
 		"platform": "Javascript/Node.js",
