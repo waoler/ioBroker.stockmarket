@@ -9,7 +9,7 @@
 const utils = require("@iobroker/adapter-core");
 
 // Load your modules here, e.g.:
-const https = require("https");
+const https = require("node:https");
 
 
 class Stockmarket extends utils.Adapter {
