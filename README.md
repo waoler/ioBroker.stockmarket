@@ -34,6 +34,8 @@ You can change the schedule settings if you like (default every 15 minutes).
 ### 0.0.1
 * (waoler) initial release
 
+[Older changelogs can be found there](CHANGELOG_OLD.md)
+
 ## License
 MIT License
 
