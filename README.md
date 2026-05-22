@@ -27,6 +27,10 @@ You can change the schedule settings if you like (default every 15 minutes).
 
 ## Changelog
 
+
+### **WORK IN PROGRESS**
+- (ioBroker-Bot) Adapter requires js-controller >= 6.0.11 now.
+
 ### 0.0.2
 * (waoler) fixed error handling
 * (waoler) fixed "instance already running "-Error
